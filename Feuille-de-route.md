@@ -1,0 +1,5 @@
+- [x] ~~Contrôle des convertisseurs numériques/analogiques~~
+- [x] ~~Contrôle des signaux *GATE*~~
+- [x] ~~Test de l'interface MIDI~~
+- [ ] **Intégrer l'interface MIDI au système de génération de signal**
+- [ ] Intégrer les éléments supplémentaires de l'interface utilisateur
