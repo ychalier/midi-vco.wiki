@@ -18,5 +18,6 @@ Statut | Tâche | Date
 🔜 | Optimisation du code | 
 🔜 | Tests d'utilisation prolongée | 
 🔜 | Rédaction de la documentation | 
+🔜 | Exploration des pistes d'amélioration | 
 
 
