@@ -1,5 +1,22 @@
-- [x] ~~Contrôle des convertisseurs numériques/analogiques~~
-- [x] ~~Contrôle des signaux *GATE*~~
-- [x] ~~Test de l'interface MIDI~~
-- [ ] **Intégrer l'interface MIDI au système de génération de signal**
-- [ ] Intégrer les éléments supplémentaires de l'interface utilisateur
+## Prototypage
+
+Statut | Tâche | Date
+------ | ----- | ----
+✅ | Test du contrôle des convertisseurs numériques analogiques | 2021-04-12
+✅ | Test du contrôle des signaux GATE | 2021-04-12
+✅ | Test de la communication MIDI avec le clavier | 2021-04-19
+✅ | Conception du protocole d'allocation des voies | 2021-04-20
+▶️ | Conception de l'interface utilisateur | 
+▶️ | Test du protocole d'allocation des voies | 
+▶️ | Test de l'interface utilisateur |
+▶️ | Implémentation de la variation de hauteur |
+
+## Mise en production
+
+Statut | Tâche | Date
+------ | ----- | ----
+🔜 | Optimisation du code | 
+🔜 | Tests d'utilisation prolongée | 
+🔜 | Rédaction de la documentation | 
+
+
