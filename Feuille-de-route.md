@@ -7,7 +7,7 @@ Statut | Tâche | Date
 ✅ | Test de la communication MIDI avec le clavier | 2021-04-19
 ✅ | Conception du protocole d'allocation des voies | 2021-04-20
 ✅ | Implémentation de la variation de hauteur | 2021-04-21
-▶️ | Conception de l'interface utilisateur | 
+✅ | Conception de l'interface utilisateur | 2021-04-21
 ▶️ | Test du protocole d'allocation des voies | 
 ▶️ | Test de l'interface utilisateur |
 
