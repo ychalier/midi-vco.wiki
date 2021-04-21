@@ -41,5 +41,14 @@ A? | Analogique | Potentiomètre de sélection du mode de polyphonie
 Les signaux GATE, étant carrés, sont générés avec huit broches numériques. Les signaux CV sont générés par l'intermédiare de quatre convertisseurs numérique-analogique MCP4822, commandés via une interface périphérique sérielle (SPI).
 
 - [Fiche technique - MCP4822](https://ww1.microchip.com/downloads/en/DeviceDoc/20002249B.pdf)
-- [Documentation - Bibliothèque SPI](https://www.arduino.cc/en/reference/SPI)
-- [Documentation - Bibliothèque MCP48xx](https://www.arduino.cc/reference/en/libraries/mcp48xx-dac-library/)
+- [Documentation - Bibliothèque `SPI`](https://www.arduino.cc/en/reference/SPI)
+- [Documentation - Bibliothèque `MCP48xx`](https://www.arduino.cc/reference/en/libraries/mcp48xx-dac-library/)
+
+## Clavier MIDI
+
+Le clavier MIDI utilisé lors du développement est un [Roland A-500PRO](https://www.roland.com/fr/products/a-500pro/), mais seule la sortie MIDI de ce clavier est considérée.
+
+- [Fiche technique - Roland](https://www.roland.com/fr/support/by_product/a-500pro/brochures/2fcdcffb-ff09-4d5c-9238-61610cdc4c69/)
+- [Spécifications MIDI](https://www.midi.org/specifications)
+- [Documentation - Bibliothèque `SoftwareSerial`](https://www.arduino.cc/en/Reference/softwareSerial)
+- [Documentation - Bibliothèque `MIDI`](https://github.com/FortySevenEffects/arduino_midi_library)
