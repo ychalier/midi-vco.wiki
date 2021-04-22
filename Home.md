@@ -1,3 +1,24 @@
 Bienvenue sur le wiki de `midi-vco` !
 
-Retrouvez la liste des pages accessibles dans le panneau latéral de droite.
+## Contenu
+
+- [Références matérielles](https://github.com/ychalier/midi-vco/wiki/R%C3%A9f%C3%A9rences-mat%C3%A9rielles)
+- [Conversion du MIDI en tension](https://github.com/ychalier/midi-vco/wiki/Conversion-du-MIDI-en-tension)
+- [Politique d'allocation des voies](https://github.com/ychalier/midi-vco/wiki/Politique-d'allocation-des-voies)
+
+## Feuille de route
+
+Statut | Tâche | Date
+------ | ----- | ----
+✅ | Test du contrôle des convertisseurs numériques analogiques | 2021-04-12
+✅ | Test du contrôle des signaux GATE | 2021-04-12
+✅ | Test de la communication MIDI avec le clavier | 2021-04-19
+✅ | Conception du protocole d'allocation des voies | 2021-04-20
+✅ | Implémentation de la variation de hauteur | 2021-04-21
+✅ | Conception de l'interface utilisateur | 2021-04-21
+▶️ | Test du protocole d'allocation des voies | 
+▶️ | Test de l'interface utilisateur |
+▶️ | Optimisation du code | 
+▶️ | Tests d'utilisation prolongée | 
+▶️ | Rédaction de la documentation | 
+▶️ | Exploration des pistes d'amélioration | 
