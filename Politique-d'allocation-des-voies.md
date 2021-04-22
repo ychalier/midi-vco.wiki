@@ -30,9 +30,9 @@ Dans le tableau ci-dessous, `VX` indique que la voie `X` est incluse dans le gro
 
 Mode | Groupe 1 | Groupe 2 | Groupe 3 | Groupe 4 | Groupe 5 | Groupe 6 | Groupe 7 | Groupe 8
 --- | --- | --- | --- | --- | --- | --- | --- | ---
-Monophonique | `V1 – V8` | — | — | — | — | — | — | —
-Duophonique |  `V1 – V4` | `V5 – V8` | — | — | — | — | — | — 
-Quadrophonique |  `V1, V2` | `V3, V4` | `V5, V6` |  `V7, V8` | — | — | — | — 
+Monophonique | `V1–V8` | — | — | — | — | — | — | —
+Duophonique |  `V1–V4` | `V5–V8` | — | — | — | — | — | — 
+Quadrophonique |  `V1,V2` | `V3,V4` | `V5,V6` |  `V7,V8` | — | — | — | — 
 Octophonique | `V1` | `V2` | `V3` | `V4` | `V5` | `V6` | `V7` | `V8`
 
 ## Filtrer les canaux MIDI
@@ -51,9 +51,9 @@ Lorsque le filtrage par canal est activé, la définition des groupes en fonctio
 
 Mode | Groupe 1 | Groupe 2 | Groupe 3 | Groupe 4 | Groupe 5 | Groupe 6 | Groupe 7 | Groupe 8
 --- | --- | --- | --- | --- | --- | --- | --- | ---
-Monophonique |  `V1, V2` `C1` | `V3, V4` `C2` | `V5, V6` `C3` |  `V7, V8` `C4` | — | — | — | — 
-Duophonique |  `V1 – V4` `C1` | `V5 – V8` `C2` | — | — | — | — | — | — 
-Quadrophonique |  `V1, V2` `C1` | `V3, V4` `C1` | `V5, V6` `C2` |  `V7, V8` `C2` | — | — | — | — 
+Monophonique |  `V1,V2` `C1` | `V3,V4` `C2` | `V5,V6` `C3` |  `V7,V8` `C4` | — | — | — | — 
+Duophonique |  `V1–V4` `C1` | `V5–V8` `C2` | — | — | — | — | — | — 
+Quadrophonique |  `V1,V2` `C1` | `V3,V4` `C1` | `V5,V6` `C2` |  `V7,V8` `C2` | — | — | — | — 
 Octophonique | `V1` `C1` | `V2` `C1` | `V3` `C2` | `V4` `C2` | `V5` `C3` | `V6` `C3` | `V7` `C4` | `V8` `C4`
 
 ## Allocation des voies
