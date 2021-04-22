@@ -4,14 +4,12 @@ Le micrologiciel gère huit voies d'oscillateurs. Chaque voie est **monophonique
 
 ### Modes de polyphonie
 
-Au maximum, huit notes peuvent être jouées en même temps : une sur chaque voie. À l'inverse, une seule note peut être jouée sur les huit voies en même temps. Plusieurs modes de fonctionnement sont donc possibles. Ci-dessous la liste des modes implémentés.
+Au maximum, huit notes peuvent être jouées en même temps : une sur chaque voie. À l'inverse, une seule note peut être jouée sur les huit voies en même temps. Plusieurs modes de fonctionnement sont donc possibles :
 
-Mode | Description
---- | ---
-Monophonique | Un seul groupe de huit voies
-Duo-phonique | Deux groupes de quatre voies
-Quadro-phonique | Quatre groupes de deux voies
-Octo-phonique | Huit groupes d'une voie
+- **monophonique** : un seul groupe de huit voies,
+- **duophonique** : Deux groupes de quatre voies,
+- **quadrophonique** : Quatre groupes de deux voies,
+- **octophonique** : Huit groupes d'une voie.
 
 La fonction d'allocation des voies a donc pour tâche, en fonction du mode choisi, de sélectionner un groupe de voie lorsqu'une note vient d'être jouée.
 
@@ -28,6 +26,15 @@ Cette représentation permet de représenter n'importe quelle partition des voie
 
 Lorsque l'utilisateur sélectionne un mode, le nombre de groupe et leur masques changent. Cela provoque des opérations mémoires qui peuvent être couteuses en temps d'exécution (allocation dynamique de mémoire, ré-initialisation de paramètres, …). Heureusement, nous connaissons le nombre maximal de groupes : huit. En effet, un groupe doit contenir au minimum une voie, et les voies de deux groupes différents doivent êtres distinctes. Nous pouvons donc initialiser dès le début huit groupes. Selon le mode sélectionné, certains ne sont pas utilisé : leur masque est tout simplement mis à 0.
 
+Dans le tableau ci-dessous, `VX` indique que la voie `X` est incluse dans le groupe.
+
+Mode | Groupe 1 | Groupe 2 | Groupe 3 | Groupe 4 | Groupe 5 | Groupe 6 | Groupe 7 | Groupe 8
+--- | --- | --- | --- | --- | --- | --- | --- | ---
+Monophonique | `V1 – V8` | — | — | — | — | — | — | —
+Duophonique |  `V1 – V4` | `V5 – V8` | — | — | — | — | — | — 
+Quadrophonique |  `V1, V2` | `V3, V4` | `V5, V6` |  `V7, V8` | — | — | — | — 
+Octophonique | `V1` | `V2` | `V3` | `V4` | `V5` | `V6` | `V7` | `V8`
+
 ## Filtrer les canaux MIDI
 
 Si l'interface MIDI-VCO est utilisée avec un séquenceur MIDI simulant plusieurs instruments (en général on utilise alors un canal par instrument), il peut être intéressant de réserver certaines voies à certains canaux MIDI.
@@ -40,14 +47,14 @@ Lorsque le filtrage par canal est désactivé, les masques de canaux sont mis à
 
 ### Nouveaux modes de polyphonie
 
-Lorsque le filtrage par canal est activé, la définition des groupes en fonction du mode change.
+Lorsque le filtrage par canal est activé, la définition des groupes en fonction du mode change. Dans le tableau ci-dessous, `CX` indique que l'on filtre le canal `X`. Selon la logique d'assignation, le mode monophonique serait identique à celui sans filtrage. Afin de gagner un mode supplémentaire, il est détourné en une version secondaire de quadrophonique.
 
-Mode | Description
---- | ---
-Monophonique | Un seul groupe de huit voies, assigné au canal 1
-Duo-phonique | Un groupe de quatre voies pour le canal 1, et un groupe de quatre voies pour le canal 2
-Quadro-phonique | Deux groupes de deux voies pour le canal 1, et deux groupes de deux voies pour le canal 2
-Octo-phonique | Un groupe de deux voies pour le canal 1, idem pour les canaux 2, 3 et 4
+Mode | Groupe 1 | Groupe 2 | Groupe 3 | Groupe 4 | Groupe 5 | Groupe 6 | Groupe 7 | Groupe 8
+--- | --- | --- | --- | --- | --- | --- | --- | ---
+Monophonique |  `V1, V2` `C1` | `V3, V4` `C2` | `V5, V6` `C3` |  `V7, V8` `C4` | — | — | — | — 
+Duophonique |  `V1 – V4` `C1` | `V5 – V8` `C2` | — | — | — | — | — | — 
+Quadrophonique |  `V1, V2` `C1` | `V3, V4` `C1` | `V5, V6` `C2` |  `V7, V8` `C2` | — | — | — | — 
+Octophonique | `V1` `C1` | `V2` `C1` | `V3` `C2` | `V4` `C2` | `V5` `C3` | `V6` `C3` | `V7` `C4` | `V8` `C4`
 
 ## Allocation des voies
 
