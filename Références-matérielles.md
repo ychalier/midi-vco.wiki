@@ -34,7 +34,7 @@ Broche | Type | Attribution
 43 | Numérique | Signal SS pour CNA 3
 45 | Numérique | Signal SS pour CNA 2
 47 | Numérique | Signal SS pour CNA 1
-A? | Analogique | Potentiomètre de sélection du mode de polyphonie
+A15 | Analogique | Potentiomètre de sélection du mode de polyphonie
 
 ## Convertisseurs numérique-analogique
 
