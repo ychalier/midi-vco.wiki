@@ -18,7 +18,7 @@ Statut | Tâche | Date
 ✅ | Conception de l'interface utilisateur | 2021-04-21
 ✅ | Test du protocole d'allocation des voies | 2021-04-29
 ✅ | Test de l'interface utilisateur | 2021-04-29
-▶️ | Intégration du mode paraphonique
+✅ | Intégration du mode paraphonique | 2021-05-03
 ▶️ | Test du mode paraphonique
 ▶️ | Intégration de l'arpégiateur
 ▶️ | Test de l'arpégiateur
