@@ -19,11 +19,11 @@ Statut | Tâche | Date
 ✅ | Test du protocole d'allocation des voies | 2021-04-29
 ✅ | Test de l'interface utilisateur | 2021-04-29
 ✅ | Intégration du mode paraphonique | 2021-05-03
-▶️ | Test du mode paraphonique
-▶️ | Intégration de l'arpégiateur
-▶️ | Test de l'arpégiateur
-▶️ | Intégration du séquenceur
-▶️ | Test du séquenceur
+▶️ | Test du mode paraphonique | 
+✅ | Intégration du séquenceur | 2021-05-08
+▶️ | Test du séquenceur | 
+✅ | Intégration de l'arpégiateur | 2021-05-09
+▶️ | Test de l'arpégiateur | 
 ▶️ | Optimisation du code | 
 ▶️ | Tests d'utilisation prolongée | 
 ▶️ | Rédaction de la documentation | 
