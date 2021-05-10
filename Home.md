@@ -5,6 +5,7 @@ Bienvenue sur le wiki de `midi-vco` !
 - [Références matérielles](https://github.com/ychalier/midi-vco/wiki/R%C3%A9f%C3%A9rences-mat%C3%A9rielles)
 - [Conversion du MIDI en tension](https://github.com/ychalier/midi-vco/wiki/Conversion-du-MIDI-en-tension)
 - [Politique d'allocation des voies](https://github.com/ychalier/midi-vco/wiki/Politique-d'allocation-des-voies)
+- [Carte des entrées](https://github.com/ychalier/midi-vco/wiki/Carte-des-entr%C3%A9es)
 
 ## Feuille de route
 
