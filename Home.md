@@ -27,6 +27,8 @@ Statut | Tâche | Date
 ✅ | Test du mode paraphonique | 2021-05-13
 ✅ | Implémentation du mode *hold* pour l'arpégiateur | 2021-05-14
 ✅ | Implémentation du séquenceur *grille* | 2021-05-14
+▶️ | Suppression des répétitions du mode *up-down* |
+▶️ | Implémentation de la durée des notes de l'arpégiateur |
 
 ## Erreurs connues
 
