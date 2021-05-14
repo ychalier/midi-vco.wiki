@@ -25,8 +25,14 @@ Statut | Tâche | Date
 ✅ | Test de l'arpégiateur | 2021-05-13
 ✅ | Test du séquenceur | 2021-05-13
 ✅ | Test du mode paraphonique | 2021-05-13
+▶️ | Implémentation du mode *hold* pour l'arpégiateur |
 ▶️ | Implémentation du séquenceur *grille* | 
-▶️ | Optimisation du code | 
-▶️ | Tests d'utilisation prolongée | 
-▶️ | Rédaction de la documentation | 
-▶️ | Exploration des pistes d'amélioration | 
+
+## Erreurs connues
+
+Statut | Description | Occurence | Résolution 
+------ | ----------- | --------- | ----------
+❌ | Lorsque le signal d'enveloppe est ignoré, utiliser le *pitch-bend* force la note jouée à la plus basse hauteur | 2021-05-13 | 
+❌ | Écart de hauteur entre la note appuyée et la note relachée lorsque le signal d'enveloppe est ignoré | 2021-05-13
+
+
