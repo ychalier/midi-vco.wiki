@@ -26,7 +26,7 @@ Statut | Tâche | Date
 ✅ | Test du séquenceur | 2021-05-13
 ✅ | Test du mode paraphonique | 2021-05-13
 ✅ | Implémentation du mode *hold* pour l'arpégiateur | 2021-05-14
-▶️ | Implémentation du séquenceur *grille* | 
+✅ | Implémentation du séquenceur *grille* | 2021-05-14
 
 ## Erreurs connues
 
