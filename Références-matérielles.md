@@ -52,3 +52,30 @@ Le clavier MIDI utilisé lors du développement est un [Roland A-500PRO](https:/
 - [Spécifications MIDI](https://www.midi.org/specifications)
 - [Documentation - Bibliothèque `SoftwareSerial`](https://www.arduino.cc/en/Reference/softwareSerial)
 - [Documentation - Bibliothèque `MIDI`](https://github.com/FortySevenEffects/arduino_midi_library)
+
+### Contrôles MIDI
+
+Contrôle | Identifiant | Type
+-------- | ----------- | ----
+B1 | 80 | Interrupteur
+B2 | 81 | Interrupteur
+B3 | 82 | Interrupteur
+B4 | 83 | Interrupteur
+R1 | 74 | Potentiomètre
+R2 | 71 | Potentiomètre
+R3 | 65 | Potentiomètre
+R4 |  2 | Potentiomètre
+R5 |  5 | Potentiomètre
+R6 | 76 | Potentiomètre
+R7 | 77 | Potentiomètre
+R8 | 78 | Potentiomètre
+R9 | 10 | Potentiomètre
+S1 | 73 | Potentiomètre à glissière
+S2 | 75 | Potentiomètre à glissière
+S3 | 72 | Potentiomètre à glissière
+S4 | 91 | Potentiomètre à glissière
+S5 | 92 | Potentiomètre à glissière
+S6 | 93 | Potentiomètre à glissière
+S7 | 94 | Potentiomètre à glissière
+S8 | 95 | Potentiomètre à glissière
+S9 | 97 | Potentiomètre à glissière
